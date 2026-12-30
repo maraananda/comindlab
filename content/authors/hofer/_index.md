@@ -39,7 +39,7 @@ education:
 social:
   - icon: envelope
     icon_pack: fas
-    link: 'mailto:mara.hofer@unibe.ch'
+    link: 'mailto:mara.hofer@students.unibe.ch'
   - icon: linkedin
     icon_pack: fab
     link: 'https://www.linkedin.com/in/mara-hofer-60b479243/'

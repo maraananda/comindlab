@@ -37,7 +37,7 @@ sections:
       title: News
       text: |
 
-        **Dezember 2026**: We are moving to the University of Basel. Please use our new email-addresses to get in touch - see [Team](https://comindlab.org/team/).
+        **December 2026**: We are moving to the University of Basel. Please use our new email-addresses to get in touch - see [Team](https://comindlab.org/team/).
 
         **November 2026**: New Publication! The paper on ethnographic practices as an approach to studying diagnostic processes, co-authored by Maike and Juliane, can be found [here](https://doi.org/10.1515/dx-2026-0116).
     

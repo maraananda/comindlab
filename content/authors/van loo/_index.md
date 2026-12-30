@@ -48,4 +48,6 @@ highlight_name: false
 user_groups:
   - Past members
 ---
-Peggy van Loo is Assistant to the Head of Research and Tele-Emergency Medicine and supports the team in administrative and research coordination.
+Peggy van Loo is Assistant to the Head of Research and Tele-Emergency Medicine at the Department of Emergency Medicine at the University Hospital of Bern and supported the team in administrative and research coordination.
+
+Peggy worked in the group until the End of 2026.
